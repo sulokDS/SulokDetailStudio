@@ -29,3 +29,16 @@
 @media(max-width:600px){.hero{height:auto;min-height:740px;padding-top:260px;align-items:flex-end}.hero-content{padding:30px 6% 95px}.hero h1{font-size:clamp(48px,13.7vw,67px);line-height:.98}.hero-image img{height:410px}.hero-shade{background:linear-gradient(0deg,#0b0d0b 2%,#0b0d0b 20%,#0b0d0bbf 51%,#0b0d0b00 80%)}.hero-bottom{flex-wrap:wrap;gap:6px;font-size:9px}.hero-actions .text-link{min-height:44px;display:flex;align-items:center}.section h2,.studio h2{font-size:clamp(40px,12vw,56px)}.booking-intro>.button{width:100%;font-size:14px}.booking .form-row{grid-template-columns:minmax(0,1fr)}.packages .service h3{font-size:32px}.brand-image{padding:9px}.product-brand figcaption{font-size:14px}select{font-size:16px}footer{gap:24px}.map-note{overflow-wrap:anywhere}}
 
 .header>.brand{flex-shrink:0}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+/* Visible, accessible submission feedback. */
+.booking-dialog{width:calc(100% - 32px);max-width:470px;max-height:calc(100dvh - 32px);overflow:auto;background:#151815;color:#f7f8f3;border:1px solid #465334;border-radius:12px;padding:32px;box-shadow:0 24px 90px #0009}
+.booking-dialog::backdrop{background:#050805d9}
+.booking-dialog h2{font:700 34px/1.15 'Barlow Condensed',sans-serif;margin:0 0 16px;text-transform:uppercase}
+.booking-dialog h2:focus{outline:none}
+.booking-dialog p{font-size:16px;line-height:1.6;color:#d4d8ce;margin:0 0 24px}
+.booking-dialog-actions{display:flex;flex-direction:column;gap:12px}
+.booking-dialog [hidden]{display:none!important}
+.booking-spinner{display:none;width:40px;height:40px;border:3px solid #414b35;border-top-color:#c7ff00;border-radius:50%;animation:booking-spin .9s linear infinite;margin:0 0 24px}
+.booking-dialog.is-sending .booking-spinner{display:block}
+@keyframes booking-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.booking-spinner{animation:none;border-style:dotted}}
