@@ -44,3 +44,18 @@
 @media(prefers-reduced-motion:reduce){.booking-spinner{animation:none;border-style:dotted}}
 
 .google-booking-panel{min-width:0}.google-booking-frame{display:block;width:100%;height:1190px;border:0;background:#0b0d0b}.google-booking-panel [hidden]{display:none!important}#booking-load-status{font-size:14px;color:var(--muted)}@media(max-width:600px){.google-booking-frame{height:1330px}}
+
+/* Visible, accessible submission feedback. */
+.booking-dialog{width:calc(100% - 32px);max-width:470px;max-height:calc(100dvh - 32px);overflow:auto;background:#151815;color:#f7f8f3;border:1px solid #465334;border-radius:12px;padding:32px;box-shadow:0 24px 90px #0009}
+.booking-dialog::backdrop{background:#050805d9}
+.booking-dialog h2{font:700 34px/1.15 'Barlow Condensed',sans-serif;margin:0 0 16px;text-transform:uppercase}
+.booking-dialog h2:focus{outline:none}
+.booking-dialog p{font-size:16px;line-height:1.6;color:#d4d8ce;margin:0 0 24px}
+.booking-dialog-actions{display:flex;flex-direction:column;gap:12px}
+.booking-dialog [hidden]{display:none!important}
+.booking-spinner{display:none;width:40px;height:40px;border:3px solid #414b35;border-top-color:#c7ff00;border-radius:50%;animation:booking-spin .9s linear infinite;margin:0 0 24px}
+.booking-dialog.is-sending .booking-spinner{display:block}
+@keyframes booking-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.booking-spinner{animation:none;border-style:dotted}}
+
+#booking-form>button{margin-bottom:16px}#booking-form input{font-size:16px}#booking-form>.text-link{display:inline-flex;min-height:44px;align-items:center}.booking-reference{font-size:38px;letter-spacing:6px;color:var(--lime)}
