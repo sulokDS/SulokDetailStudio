@@ -42,3 +42,5 @@
 .booking-dialog.is-sending .booking-spinner{display:block}
 @keyframes booking-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.booking-spinner{animation:none;border-style:dotted}}
+
+.google-booking-panel{min-width:0}.google-booking-frame{display:block;width:100%;height:1190px;border:0;background:#0b0d0b}.google-booking-panel [hidden]{display:none!important}#booking-load-status{font-size:14px;color:var(--muted)}@media(max-width:600px){.google-booking-frame{height:1330px}}
