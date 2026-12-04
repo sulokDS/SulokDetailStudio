@@ -4,7 +4,7 @@ const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#m
 function closeMenu(){menu.setAttribute('aria-expanded','false');nav.classList.remove('is-open');}
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('is-open',open);});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});
-const prices={maintenance:'From ₱140. Price varies by motorcycle size.',cvt:'₱350 all-in.',detail:'From ₱450. Price varies by motorcycle size.',help:'We will help you choose the right service.'};
+const prices={maintenance:'Opening discount: from ₱95 (regularly from ₱140). Price varies by motorcycle size.',cvt:'₱350 all-in.',detail:'Opening discount: from ₱370 (regularly from ₱450). Price varies by motorcycle size.',help:'We will help you choose the right service.'};
 const showPrice=()=>document.querySelector('#selected-price').textContent=prices[form.elements.service.value];form.elements.service.addEventListener('change',showPrice);showPrice();
 document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{if(pending||busy)return;const v=a.dataset.service;form.elements.service.value=v.includes('Maintenance')?'maintenance':v.includes('CVT')?'cvt':'detail';showPrice();}));
 form.elements.date.min=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Manila',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
